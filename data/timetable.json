@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "timezone": "Europe/Prague",
   "className": "4.A",
-  "updatedAt": "2026-11-30T05:01:38.406Z",
+  "updatedAt": "2026-11-30T14:42:54.656Z",
   "weeks": {
     "last": {
       "label": "last",
@@ -341,7 +341,7 @@
               "groups": [
                 "4S1a"
               ],
-              "theme": "",
+              "theme": "Unidad 10: ser, estar, hay. pág.94",
               "change": null
             },
             {
@@ -703,14 +703,20 @@
           "atoms": [
             {
               "hourId": 2,
-              "subjectAbbrev": "M",
-              "subjectName": "Matematika",
+              "subjectAbbrev": "",
+              "subjectName": "",
               "teacherAbbrev": "",
               "teacherName": "",
-              "room": "101",
+              "room": "",
               "groups": [],
               "theme": "",
-              "change": null
+              "change": {
+                "type": "Canceled",
+                "description": "Canceled",
+                "time": "8:30 - 9:15",
+                "typeAbbrev": "",
+                "typeName": ""
+              }
             },
             {
               "hourId": 3,
@@ -720,7 +726,7 @@
               "teacherName": "",
               "room": "206",
               "groups": [],
-              "theme": "",
+              "theme": "Selbstorganisiertes Lernen",
               "change": {
                 "type": "Substitution",
                 "description": "Substitution",
@@ -739,7 +745,7 @@
               "groups": [
                 "4SJ1"
               ],
-              "theme": "",
+              "theme": "Unidad 10 los colores, los muebles p. 95",
               "change": null
             },
             {
@@ -761,7 +767,7 @@
               "teacherName": "",
               "room": "204",
               "groups": [],
-              "theme": "",
+              "theme": "Reformation, Gegenreformation",
               "change": null
             },
             {
@@ -772,7 +778,7 @@
               "teacherName": "",
               "room": "201",
               "groups": [],
-              "theme": "",
+              "theme": "Erben",
               "change": null
             },
             {
