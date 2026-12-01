@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "timezone": "Europe/Prague",
   "className": "4.A",
-  "updatedAt": "2026-11-30T14:42:54.656Z",
+  "updatedAt": "2026-12-01T05:01:14.407Z",
   "weeks": {
     "last": {
       "label": "last",
@@ -1801,36 +1801,33 @@
               "subjectName": "Matematika",
               "teacherAbbrev": "",
               "teacherName": "",
-              "room": "102",
+              "room": "JID",
               "groups": [],
               "theme": "",
-              "change": null
+              "change": {
+                "type": "RoomChanged",
+                "description": "RoomChanged",
+                "time": "8:30 - 9:15",
+                "typeAbbrev": "",
+                "typeName": ""
+              }
             },
             {
               "hourId": 3,
-              "subjectAbbrev": "Tv",
-              "subjectName": "Tělesná výchova",
+              "subjectAbbrev": "M",
+              "subjectName": "Matematika",
               "teacherAbbrev": "",
               "teacherName": "",
-              "room": "TURN",
-              "groups": [
-                "4TMa"
-              ],
+              "room": "206",
+              "groups": [],
               "theme": "",
-              "change": null
-            },
-            {
-              "hourId": 3,
-              "subjectAbbrev": "IVT",
-              "subjectName": "Informatika a výpočetní technika",
-              "teacherAbbrev": "",
-              "teacherName": "",
-              "room": "104",
-              "groups": [
-                "4ITK"
-              ],
-              "theme": "",
-              "change": null
+              "change": {
+                "type": "Added",
+                "description": "Added",
+                "time": "9:25 - 10:10",
+                "typeAbbrev": "",
+                "typeName": ""
+              }
             },
             {
               "hourId": 4,
