@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "timezone": "Europe/Prague",
   "className": "4.A",
-  "updatedAt": "2026-12-01T05:01:14.407Z",
+  "updatedAt": "2026-12-01T22:04:02.887Z",
   "weeks": {
     "last": {
       "label": "last",
@@ -588,7 +588,7 @@
               "teacherName": "",
               "room": "210",
               "groups": [],
-              "theme": "Festavals Presentations",
+              "theme": "Festivals Presentations",
               "change": null
             },
             {
@@ -827,7 +827,7 @@
               "groups": [
                 "4TVK"
               ],
-              "theme": "",
+              "theme": "Pětiboj",
               "change": null
             },
             {
@@ -840,7 +840,7 @@
               "groups": [
                 "4TKa"
               ],
-              "theme": "",
+              "theme": "viz zápis David Lukeš",
               "change": null
             },
             {
@@ -853,7 +853,7 @@
               "groups": [
                 "4TVK"
               ],
-              "theme": "",
+              "theme": "Pětiboj",
               "change": null
             },
             {
@@ -866,7 +866,7 @@
               "groups": [
                 "4TKa"
               ],
-              "theme": "",
+              "theme": "viz zápis David Lukeš",
               "change": null
             },
             {
@@ -877,7 +877,7 @@
               "teacherName": "",
               "room": "206",
               "groups": [],
-              "theme": "",
+              "theme": "Satzbau (Relativsätze, Nachtrag, etc)",
               "change": {
                 "type": "Added",
                 "description": "Added",
@@ -894,7 +894,7 @@
               "teacherName": "",
               "room": "101",
               "groups": [],
-              "theme": "",
+              "theme": "Working on the presentations",
               "change": {
                 "type": "Substitution",
                 "description": "Substitution",
@@ -911,7 +911,7 @@
               "teacherName": "",
               "room": "209",
               "groups": [],
-              "theme": "",
+              "theme": "Schularbeitsstoff, Presentation",
               "change": null
             },
             {
@@ -922,7 +922,7 @@
               "teacherName": "",
               "room": "106",
               "groups": [],
-              "theme": "",
+              "theme": "Lernkompetenz",
               "change": null
             }
           ]
@@ -964,7 +964,13 @@
               "room": "102",
               "groups": [],
               "theme": "",
-              "change": null
+              "change": {
+                "type": "Substitution",
+                "description": "Substitution",
+                "time": "10:25 - 11:10",
+                "typeAbbrev": "",
+                "typeName": ""
+              }
             },
             {
               "hourId": 5,
@@ -1484,9 +1490,9 @@
               "subjectName": "Tělesná výchova",
               "teacherAbbrev": "",
               "teacherName": "",
-              "room": "TURN",
+              "room": "",
               "groups": [
-                "4TVK"
+                "4TKa"
               ],
               "theme": "",
               "change": null
@@ -1497,6 +1503,25 @@
               "subjectName": "Tělesná výchova",
               "teacherAbbrev": "",
               "teacherName": "",
+              "room": "TURN",
+              "groups": [
+                "4TVK"
+              ],
+              "theme": "",
+              "change": {
+                "type": "Substitution",
+                "description": "Substitution",
+                "time": "9:25 - 10:10",
+                "typeAbbrev": "",
+                "typeName": ""
+              }
+            },
+            {
+              "hourId": 4,
+              "subjectAbbrev": "Tv",
+              "subjectName": "Tělesná výchova",
+              "teacherAbbrev": "",
+              "teacherName": "",
               "room": "",
               "groups": [
                 "4TKa"
@@ -1515,20 +1540,13 @@
                 "4TVK"
               ],
               "theme": "",
-              "change": null
-            },
-            {
-              "hourId": 4,
-              "subjectAbbrev": "Tv",
-              "subjectName": "Tělesná výchova",
-              "teacherAbbrev": "",
-              "teacherName": "",
-              "room": "",
-              "groups": [
-                "4TKa"
-              ],
-              "theme": "",
-              "change": null
+              "change": {
+                "type": "Substitution",
+                "description": "Substitution",
+                "time": "10:25 - 11:10",
+                "typeAbbrev": "",
+                "typeName": ""
+              }
             },
             {
               "hourId": 5,
@@ -1857,14 +1875,20 @@
             },
             {
               "hourId": 5,
-              "subjectAbbrev": "AJ",
-              "subjectName": "Anglický jazyk",
+              "subjectAbbrev": "VO",
+              "subjectName": "Výtvarný obor",
               "teacherAbbrev": "",
               "teacherName": "",
               "room": "210",
               "groups": [],
               "theme": "",
-              "change": null
+              "change": {
+                "type": "Substitution",
+                "description": "Substitution",
+                "time": "11:20 - 12:05",
+                "typeAbbrev": "",
+                "typeName": ""
+              }
             },
             {
               "hourId": 6,
