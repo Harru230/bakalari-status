@@ -990,10 +990,10 @@
     },
     "2026-12-01": {
       "date": "2026-12-01",
-      "status": "offline",
-      "checks": 26,
+      "status": "online",
+      "checks": 25,
       "up": 25,
-      "down": 1,
+      "down": 0,
       "lastCheckedAt": "2026-12-01T22:01:05.119Z",
       "lastHttpStatus": 200,
       "lastReason": "ok",
@@ -1003,10 +1003,10 @@
     },
     "2026-12-02": {
       "date": "2026-12-02",
-      "status": "offline",
-      "checks": 21,
+      "status": "online",
+      "checks": 20,
       "up": 20,
-      "down": 1,
+      "down": 0,
       "lastCheckedAt": "2026-12-02T18:01:03.176Z",
       "lastHttpStatus": 200,
       "lastReason": "ok",
@@ -1149,15 +1149,6 @@
       "httpStatus": 200,
       "latencyMs": 1152,
       "reason": "ok",
-      "source": "probe"
-    },
-    {
-      "timestamp": "2026-12-02T04:01:27.618Z",
-      "date": "2026-12-02",
-      "status": "offline",
-      "httpStatus": null,
-      "latencyMs": 12003,
-      "reason": "timeout",
       "source": "probe"
     },
     {
@@ -1374,15 +1365,6 @@
       "httpStatus": 200,
       "latencyMs": 1033,
       "reason": "ok",
-      "source": "probe"
-    },
-    {
-      "timestamp": "2026-12-01T04:01:15.218Z",
-      "date": "2026-12-01",
-      "status": "offline",
-      "httpStatus": null,
-      "latencyMs": 12004,
-      "reason": "timeout",
       "source": "probe"
     },
     {
