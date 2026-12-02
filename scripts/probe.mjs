@@ -7,6 +7,8 @@ import {
   validateStatusDocument,
 } from '../src/lib/aggregate.mjs';
 import {
+  DEFAULT_RETRIES,
+  DEFAULT_RETRY_DELAY_MS,
   DEFAULT_TARGET_URL,
   DEFAULT_TIMEOUT_MS,
   checkLoginEndpoint,
@@ -65,6 +67,16 @@ export async function runProbeCli(options = {}) {
     (process.env.PROBE_TIMEOUT_MS !== undefined && process.env.PROBE_TIMEOUT_MS !== ''
       ? Number(process.env.PROBE_TIMEOUT_MS)
       : DEFAULT_TIMEOUT_MS);
+  const rawRetries =
+    options.retries ??
+    (process.env.PROBE_RETRIES !== undefined && process.env.PROBE_RETRIES !== ''
+      ? Number(process.env.PROBE_RETRIES)
+      : DEFAULT_RETRIES);
+  const rawRetryDelayMs =
+    options.retryDelayMs ??
+    (process.env.PROBE_RETRY_DELAY_MS !== undefined && process.env.PROBE_RETRY_DELAY_MS !== ''
+      ? Number(process.env.PROBE_RETRY_DELAY_MS)
+      : DEFAULT_RETRY_DELAY_MS);
   const fetchImpl = options.fetchImpl ?? fetch;
   const now = options.now ?? (() => new Date());
   const logger = options.logger ?? console;
@@ -72,8 +84,11 @@ export async function runProbeCli(options = {}) {
   const existingDoc = await loadStatusDocument(statusFile, now);
   const result = await checkLoginEndpoint(targetUrl, {
     timeoutMs: rawTimeout,
+    retries: rawRetries,
+    retryDelayMs: rawRetryDelayMs,
     fetchImpl,
     now,
+    ...(options.sleepImpl ? { sleepImpl: options.sleepImpl } : {}),
   });
 
   const nextDoc = mergeCheckIntoDocument(

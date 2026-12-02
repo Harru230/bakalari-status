@@ -7,7 +7,12 @@ import os from 'node:os';
 import path from 'node:path';
 import { promisify } from 'node:util';
 import { fileURLToPath } from 'node:url';
-import { checkLoginEndpoint } from '../../src/lib/probe.mjs';
+import {
+  DEFAULT_RETRIES,
+  DEFAULT_RETRY_DELAY_MS,
+  DEFAULT_TIMEOUT_MS,
+  checkLoginEndpoint,
+} from '../../src/lib/probe.mjs';
 import { runProbeCli } from '../../scripts/probe.mjs';
 import { validateStatusDocument } from '../../src/lib/aggregate.mjs';
 
@@ -159,7 +164,7 @@ describe('checkLoginEndpoint', () => {
       ['/server-error', 500],
       ['/unavailable', 503],
     ]) {
-      const result = await checkLoginEndpoint(`${baseUrl}${pathname}`);
+      const result = await checkLoginEndpoint(`${baseUrl}${pathname}`, { retries: 0 });
       assert.equal(result.ok, false);
       assert.equal(result.status, 'offline');
       assert.equal(result.httpStatus, expectedCode);
@@ -168,7 +173,7 @@ describe('checkLoginEndpoint', () => {
   });
 
   it('classifies hung sockets as timeout after timeoutMs', async () => {
-    const result = await checkLoginEndpoint(`${baseUrl}/hang`, { timeoutMs: 80 });
+    const result = await checkLoginEndpoint(`${baseUrl}/hang`, { timeoutMs: 80, retries: 0 });
     assert.equal(result.ok, false);
     assert.equal(result.status, 'offline');
     assert.equal(result.httpStatus, null);
@@ -177,7 +182,7 @@ describe('checkLoginEndpoint', () => {
   });
 
   it('classifies closed ports (ECONNREFUSED) as network_error without leaking error strings', async () => {
-    const result = await checkLoginEndpoint(closedPortUrl, { timeoutMs: 2000 });
+    const result = await checkLoginEndpoint(closedPortUrl, { timeoutMs: 2000, retries: 0 });
     assert.equal(result.ok, false);
     assert.equal(result.status, 'offline');
     assert.equal(result.httpStatus, null);
@@ -188,7 +193,7 @@ describe('checkLoginEndpoint', () => {
   });
 
   it('classifies destroyed sockets (UND_ERR_SOCKET) as network_error', async () => {
-    const result = await checkLoginEndpoint(`${baseUrl}/reset`, { timeoutMs: 2000 });
+    const result = await checkLoginEndpoint(`${baseUrl}/reset`, { timeoutMs: 2000, retries: 0 });
     assert.equal(result.ok, false);
     assert.equal(result.status, 'offline');
     assert.equal(result.httpStatus, null);
@@ -202,6 +207,7 @@ describe('checkLoginEndpoint', () => {
     const agg = new AggregateError([inner], 'all failed');
     const top = new TypeError('fetch failed', { cause: agg });
     const result = await checkLoginEndpoint('https://bakalari.oegp.cz/login', {
+      retries: 0,
       fetchImpl: async () => {
         throw top;
       },
@@ -209,6 +215,75 @@ describe('checkLoginEndpoint', () => {
     assert.equal(result.status, 'offline');
     assert.equal(result.reason, 'timeout');
     assert.equal(result.httpStatus, null);
+  });
+
+  it('retries once by default on transient timeout and succeeds if retry returns HTTP 200', async () => {
+    assert.equal(DEFAULT_TIMEOUT_MS, 20_000);
+    assert.equal(DEFAULT_RETRIES, 1);
+    assert.equal(DEFAULT_RETRY_DELAY_MS, 3_000);
+
+    let attempts = 0;
+    const sleeps = [];
+    const timeoutErr = Object.assign(new Error('aborted'), { name: 'TimeoutError' });
+    const result = await checkLoginEndpoint('https://bakalari.oegp.cz/login', {
+      sleepImpl: async (ms) => {
+        sleeps.push(ms);
+      },
+      fetchImpl: async () => {
+        attempts += 1;
+        if (attempts === 1) {
+          throw timeoutErr;
+        }
+        return { status: 200, body: { cancel: async () => {} } };
+      },
+    });
+
+    assert.equal(attempts, 2);
+    assert.deepEqual(sleeps, [DEFAULT_RETRY_DELAY_MS]);
+    assert.equal(result.ok, true);
+    assert.equal(result.status, 'online');
+    assert.equal(result.httpStatus, 200);
+    assert.equal(result.reason, 'ok');
+  });
+
+  it('retries on 503 and network_error, but not on deterministic 404 or 302 responses', async () => {
+    let transientAttempts = 0;
+    const recovered = await checkLoginEndpoint('https://bakalari.oegp.cz/login', {
+      retryDelayMs: 0,
+      fetchImpl: async () => {
+        transientAttempts += 1;
+        if (transientAttempts === 1) {
+          return { status: 503, body: { cancel: async () => {} } };
+        }
+        return { status: 200, body: { cancel: async () => {} } };
+      },
+    });
+    assert.equal(transientAttempts, 2);
+    assert.equal(recovered.status, 'online');
+
+    let netAttempts = 0;
+    const netFailed = await checkLoginEndpoint('https://bakalari.oegp.cz/login', {
+      retryDelayMs: 0,
+      fetchImpl: async () => {
+        netAttempts += 1;
+        throw new TypeError('fetch failed');
+      },
+    });
+    assert.equal(netAttempts, 2);
+    assert.equal(netFailed.status, 'offline');
+    assert.equal(netFailed.reason, 'network_error');
+
+    let deterministicAttempts = 0;
+    const notFound = await checkLoginEndpoint('https://bakalari.oegp.cz/login', {
+      retryDelayMs: 0,
+      fetchImpl: async () => {
+        deterministicAttempts += 1;
+        return { status: 404, body: { cancel: async () => {} } };
+      },
+    });
+    assert.equal(deterministicAttempts, 1);
+    assert.equal(notFound.status, 'offline');
+    assert.equal(notFound.httpStatus, 404);
   });
 
   it('validates invalid options with RangeError/TypeError', async () => {
@@ -222,6 +297,18 @@ describe('checkLoginEndpoint', () => {
     );
     await assert.rejects(
       () => checkLoginEndpoint(`${baseUrl}/login`, { timeoutMs: Number.NaN }),
+      RangeError,
+    );
+    await assert.rejects(
+      () => checkLoginEndpoint(`${baseUrl}/login`, { retries: -1 }),
+      RangeError,
+    );
+    await assert.rejects(
+      () => checkLoginEndpoint(`${baseUrl}/login`, { retries: 1.5 }),
+      RangeError,
+    );
+    await assert.rejects(
+      () => checkLoginEndpoint(`${baseUrl}/login`, { retryDelayMs: -1 }),
       RangeError,
     );
     await assert.rejects(
@@ -298,6 +385,8 @@ describe('scripts/probe.mjs CLI', () => {
         statusFile,
         targetUrl: `${baseUrl}/hang`,
         timeoutMs: 80,
+        retries: 1,
+        retryDelayMs: 10,
         now: () => new Date('2026-11-23T14:15:00.000Z'),
         logger: { log: (line) => logs.push(line) },
       });
