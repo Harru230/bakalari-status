@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "timezone": "Europe/Prague",
   "className": "4.A",
-  "updatedAt": "2026-12-02T05:01:32.522Z",
+  "updatedAt": "2026-12-03T03:18:47.573Z",
   "weeks": {
     "last": {
       "label": "last",
@@ -941,7 +941,7 @@
               "teacherName": "",
               "room": "206",
               "groups": [],
-              "theme": "",
+              "theme": "Zusammen leben",
               "change": null
             },
             {
@@ -952,7 +952,7 @@
               "teacherName": "",
               "room": "109",
               "groups": [],
-              "theme": "",
+              "theme": "Zusammen leben",
               "change": null
             },
             {
@@ -963,7 +963,7 @@
               "teacherName": "",
               "room": "102",
               "groups": [],
-              "theme": "",
+              "theme": "Samostatné studium",
               "change": {
                 "type": "Substitution",
                 "description": "Substitution",
@@ -982,7 +982,7 @@
               "groups": [
                 "4S1a"
               ],
-              "theme": "",
+              "theme": "La casa / piso de ensueńo. Manual p.96",
               "change": null
             },
             {
@@ -995,7 +995,7 @@
               "groups": [
                 "4SJ1"
               ],
-              "theme": "",
+              "theme": "La casa / piso de ensueno Manual p. 96",
               "change": null
             },
             {
