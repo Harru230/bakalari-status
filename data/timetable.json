@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "timezone": "Europe/Prague",
   "className": "4.A",
-  "updatedAt": "2026-12-04T05:01:39.309Z",
+  "updatedAt": "2026-12-04T13:58:23.375Z",
   "weeks": {
     "last": {
       "label": "last",
@@ -1185,7 +1185,7 @@
               "groups": [
                 "NPMO"
               ],
-              "theme": "",
+              "theme": "Vietasche Formeln, Ungleichungen (2.3.4, 2.3.8, 2.4.14)",
               "change": null
             },
             {
