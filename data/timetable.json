@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "timezone": "Europe/Prague",
   "className": "4.A",
-  "updatedAt": "2026-12-03T05:01:42.257Z",
+  "updatedAt": "2026-12-04T04:54:36.114Z",
   "weeks": {
     "last": {
       "label": "last",
@@ -1082,7 +1082,7 @@
               "teacherName": "",
               "room": "105",
               "groups": [],
-              "theme": "",
+              "theme": "2. SA",
               "change": {
                 "type": "Added",
                 "description": "Added",
@@ -1099,7 +1099,7 @@
               "teacherName": "",
               "room": "105",
               "groups": [],
-              "theme": "",
+              "theme": "Tschechisch-Schularbeit",
               "change": {
                 "type": "Substitution",
                 "description": "Substitution",
@@ -1116,7 +1116,7 @@
               "teacherName": "",
               "room": "109",
               "groups": [],
-              "theme": "",
+              "theme": "Artikel",
               "change": null
             },
             {
@@ -1129,7 +1129,7 @@
               "groups": [
                 "4S1A"
               ],
-              "theme": "",
+              "theme": "Mi casa de ensueno, Alegría 2 unidad 1 ?Qué hacemos? p. 14, 15",
               "change": null
             },
             {
@@ -1140,7 +1140,7 @@
               "teacherName": "",
               "room": "106",
               "groups": [],
-              "theme": "",
+              "theme": "Němcová",
               "change": null
             },
             {
@@ -1151,7 +1151,7 @@
               "teacherName": "",
               "room": "102",
               "groups": [],
-              "theme": "",
+              "theme": "Stehende Welle in Musikinstrumenten",
               "change": null
             },
             {
@@ -1164,7 +1164,7 @@
               "groups": [
                 "NOD1"
               ],
-              "theme": "",
+              "theme": "Leseverstehen B2, Aufgaben 3+4, S. 40-41",
               "change": null
             }
           ]
@@ -1490,9 +1490,9 @@
               "subjectName": "Tělesná výchova",
               "teacherAbbrev": "",
               "teacherName": "",
-              "room": "",
+              "room": "TURN",
               "groups": [
-                "4TKa"
+                "4TVK"
               ],
               "theme": "",
               "change": null
@@ -1503,25 +1503,6 @@
               "subjectName": "Tělesná výchova",
               "teacherAbbrev": "",
               "teacherName": "",
-              "room": "TURN",
-              "groups": [
-                "4TVK"
-              ],
-              "theme": "",
-              "change": {
-                "type": "Substitution",
-                "description": "Substitution",
-                "time": "9:25 - 10:10",
-                "typeAbbrev": "",
-                "typeName": ""
-              }
-            },
-            {
-              "hourId": 4,
-              "subjectAbbrev": "Tv",
-              "subjectName": "Tělesná výchova",
-              "teacherAbbrev": "",
-              "teacherName": "",
               "room": "",
               "groups": [
                 "4TKa"
@@ -1540,13 +1521,20 @@
                 "4TVK"
               ],
               "theme": "",
-              "change": {
-                "type": "Substitution",
-                "description": "Substitution",
-                "time": "10:25 - 11:10",
-                "typeAbbrev": "",
-                "typeName": ""
-              }
+              "change": null
+            },
+            {
+              "hourId": 4,
+              "subjectAbbrev": "Tv",
+              "subjectName": "Tělesná výchova",
+              "teacherAbbrev": "",
+              "teacherName": "",
+              "room": "",
+              "groups": [
+                "4TKa"
+              ],
+              "theme": "",
+              "change": null
             },
             {
               "hourId": 5,
