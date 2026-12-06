@@ -2,13 +2,13 @@
   "schemaVersion": 1,
   "target": "https://bakalari.oegp.cz/login",
   "timezone": "Europe/Prague",
-  "generatedAt": "2026-12-06T21:01:04.081Z",
+  "generatedAt": "2026-12-06T22:01:04.079Z",
   "historyStartDate": "2026-09-17",
   "currentStatus": {
     "status": "online",
-    "checkedAt": "2026-12-06T21:01:04.078Z",
+    "checkedAt": "2026-12-06T22:01:04.074Z",
     "httpStatus": 200,
-    "latencyMs": 1013,
+    "latencyMs": 882,
     "reason": "ok"
   },
   "days": {
@@ -1056,10 +1056,10 @@
     "2026-12-06": {
       "date": "2026-12-06",
       "status": "online",
-      "checks": 25,
-      "up": 25,
+      "checks": 26,
+      "up": 26,
       "down": 0,
-      "lastCheckedAt": "2026-12-06T21:01:04.078Z",
+      "lastCheckedAt": "2026-12-06T22:01:04.074Z",
       "lastHttpStatus": 200,
       "lastReason": "ok",
       "sources": [
@@ -1068,6 +1068,15 @@
     }
   },
   "recentChecks": [
+    {
+      "timestamp": "2026-12-06T22:01:04.074Z",
+      "date": "2026-12-06",
+      "status": "online",
+      "httpStatus": 200,
+      "latencyMs": 882,
+      "reason": "ok",
+      "source": "probe"
+    },
     {
       "timestamp": "2026-12-06T21:01:04.078Z",
       "date": "2026-12-06",
@@ -2856,15 +2865,6 @@
       "status": "online",
       "httpStatus": 200,
       "latencyMs": 930,
-      "reason": "ok",
-      "source": "probe"
-    },
-    {
-      "timestamp": "2026-11-29T02:01:04.214Z",
-      "date": "2026-11-29",
-      "status": "online",
-      "httpStatus": 200,
-      "latencyMs": 923,
       "reason": "ok",
       "source": "probe"
     }
