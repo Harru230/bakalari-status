@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "timezone": "Europe/Prague",
   "className": "4.A",
-  "updatedAt": "2026-12-07T05:01:44.116Z",
+  "updatedAt": "2026-12-07T14:27:20.878Z",
   "weeks": {
     "last": {
       "label": "last",
@@ -765,7 +765,7 @@
               "teacherName": "",
               "room": "101",
               "groups": [],
-              "theme": "",
+              "theme": "Vektoren im Raum: Interpretation und Regeln",
               "change": null
             },
             {
@@ -776,7 +776,7 @@
               "teacherName": "",
               "room": "206",
               "groups": [],
-              "theme": "",
+              "theme": "Oprava testu, periodická soustva prvků",
               "change": {
                 "type": "Added",
                 "description": "Added",
@@ -795,7 +795,7 @@
               "groups": [
                 "4SJ1"
               ],
-              "theme": "",
+              "theme": "Alegría 2, unidad 1, el tiempo atmosférico",
               "change": null
             },
             {
@@ -806,7 +806,7 @@
               "teacherName": "",
               "room": "205",
               "groups": [],
-              "theme": "",
+              "theme": "Schularbeit aus Englisch",
               "change": {
                 "type": "Added",
                 "description": "Added",
@@ -823,7 +823,7 @@
               "teacherName": "",
               "room": "204",
               "groups": [],
-              "theme": "",
+              "theme": "Habsburger - Maximilian I., Entstehung des Weltreichs",
               "change": null
             },
             {
@@ -834,7 +834,7 @@
               "teacherName": "",
               "room": "201",
               "groups": [],
-              "theme": "",
+              "theme": "Oprava SA",
               "change": null
             },
             {
@@ -1071,7 +1071,7 @@
               "teacherName": "",
               "room": "110",
               "groups": [],
-              "theme": "",
+              "theme": "Chemické vazby",
               "change": null
             }
           ]
