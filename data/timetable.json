@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "timezone": "Europe/Prague",
   "className": "4.A",
-  "updatedAt": "2026-12-08T05:01:29.595Z",
+  "updatedAt": "2026-12-08T15:01:38.415Z",
   "weeks": {
     "last": {
       "label": "last",
@@ -305,7 +305,7 @@
               "teacherName": "",
               "room": "106",
               "groups": [],
-              "theme": "Lernkompetenz",
+              "theme": "Erkunden von Interessensgebieten",
               "change": null
             }
           ]
@@ -864,7 +864,7 @@
               "teacherName": "",
               "room": "109",
               "groups": [],
-              "theme": "",
+              "theme": "Artikel",
               "change": null
             },
             {
@@ -877,7 +877,7 @@
               "groups": [
                 "4TVK"
               ],
-              "theme": "",
+              "theme": "Pětiboj",
               "change": null
             },
             {
@@ -890,7 +890,7 @@
               "groups": [
                 "4TKa"
               ],
-              "theme": "",
+              "theme": "viz zápis David Lukeš",
               "change": null
             },
             {
@@ -903,7 +903,7 @@
               "groups": [
                 "4TVK"
               ],
-              "theme": "",
+              "theme": "Pětiboj",
               "change": null
             },
             {
@@ -916,7 +916,7 @@
               "groups": [
                 "4TKa"
               ],
-              "theme": "",
+              "theme": "viz zápis  David Lukeš",
               "change": null
             },
             {
@@ -927,7 +927,7 @@
               "teacherName": "",
               "room": "101",
               "groups": [],
-              "theme": "",
+              "theme": "Vektoren im Raum: Regeln und Raumvorstellung",
               "change": null
             },
             {
@@ -938,7 +938,7 @@
               "teacherName": "",
               "room": "101",
               "groups": [],
-              "theme": "",
+              "theme": "Klima u Vegetationsyonen Samerika",
               "change": null
             },
             {
@@ -949,7 +949,7 @@
               "teacherName": "",
               "room": "209",
               "groups": [],
-              "theme": "",
+              "theme": "Topic 3 - On the Wrong Side of the Law, Unit 5 - Crime, 66 pp.",
               "change": null
             },
             {
@@ -960,7 +960,7 @@
               "teacherName": "",
               "room": "106",
               "groups": [],
-              "theme": "",
+              "theme": "Erkunden von Interessensgebieten",
               "change": null
             }
           ]
