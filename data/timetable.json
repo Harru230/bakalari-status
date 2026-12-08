@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "timezone": "Europe/Prague",
   "className": "4.A",
-  "updatedAt": "2026-12-07T14:27:20.878Z",
+  "updatedAt": "2026-12-08T05:01:29.595Z",
   "weeks": {
     "last": {
       "label": "last",
@@ -1811,116 +1811,122 @@
           "atoms": [
             {
               "hourId": 1,
-              "subjectAbbrev": "NPMO",
-              "subjectName": "Mathematika - olympiáda",
+              "subjectAbbrev": "",
+              "subjectName": "",
               "teacherAbbrev": "",
               "teacherName": "",
-              "room": "102",
-              "groups": [
-                "NPMO"
-              ],
+              "room": "",
+              "groups": [],
               "theme": "",
-              "change": null
+              "change": {
+                "type": "Removed",
+                "description": "Removed",
+                "time": "7:45 - 8:30",
+                "typeAbbrev": "",
+                "typeName": ""
+              }
             },
             {
               "hourId": 2,
-              "subjectAbbrev": "M",
-              "subjectName": "Matematika",
+              "subjectAbbrev": "SKA",
+              "subjectName": "Školní akce",
               "teacherAbbrev": "",
               "teacherName": "",
-              "room": "102",
+              "room": "",
               "groups": [],
               "theme": "",
-              "change": null
+              "change": {
+                "type": "Absence",
+                "description": "Školní akce",
+                "time": "8:30 - 12:55",
+                "typeAbbrev": "SKA",
+                "typeName": "Školní akce"
+              }
             },
             {
               "hourId": 3,
-              "subjectAbbrev": "Tv",
-              "subjectName": "Tělesná výchova",
+              "subjectAbbrev": "SKA",
+              "subjectName": "Školní akce",
               "teacherAbbrev": "",
               "teacherName": "",
-              "room": "TURN",
-              "groups": [
-                "4TMa"
-              ],
+              "room": "",
+              "groups": [],
               "theme": "",
-              "change": null
-            },
-            {
-              "hourId": 3,
-              "subjectAbbrev": "IVT",
-              "subjectName": "Informatika a výpočetní technika",
-              "teacherAbbrev": "",
-              "teacherName": "",
-              "room": "104",
-              "groups": [
-                "4ITK"
-              ],
-              "theme": "",
-              "change": null
+              "change": {
+                "type": "Absence",
+                "description": "Školní akce",
+                "time": "8:30 - 12:55",
+                "typeAbbrev": "SKA",
+                "typeName": "Školní akce"
+              }
             },
             {
               "hourId": 4,
-              "subjectAbbrev": "Tv",
-              "subjectName": "Tělesná výchova",
+              "subjectAbbrev": "SKA",
+              "subjectName": "Školní akce",
               "teacherAbbrev": "",
               "teacherName": "",
-              "room": "TURN",
-              "groups": [
-                "4TMa"
-              ],
+              "room": "",
+              "groups": [],
               "theme": "",
-              "change": null
-            },
-            {
-              "hourId": 4,
-              "subjectAbbrev": "IVT",
-              "subjectName": "Informatika a výpočetní technika",
-              "teacherAbbrev": "",
-              "teacherName": "",
-              "room": "104",
-              "groups": [
-                "4ITK"
-              ],
-              "theme": "",
-              "change": null
+              "change": {
+                "type": "Absence",
+                "description": "Školní akce",
+                "time": "8:30 - 12:55",
+                "typeAbbrev": "SKA",
+                "typeName": "Školní akce"
+              }
             },
             {
               "hourId": 5,
-              "subjectAbbrev": "AJ",
-              "subjectName": "Anglický jazyk",
+              "subjectAbbrev": "SKA",
+              "subjectName": "Školní akce",
               "teacherAbbrev": "",
               "teacherName": "",
-              "room": "210",
+              "room": "",
               "groups": [],
               "theme": "",
-              "change": null
+              "change": {
+                "type": "Absence",
+                "description": "Školní akce",
+                "time": "8:30 - 12:55",
+                "typeAbbrev": "SKA",
+                "typeName": "Školní akce"
+              }
             },
             {
               "hourId": 6,
-              "subjectAbbrev": "VO",
-              "subjectName": "Výtvarný obor",
+              "subjectAbbrev": "SKA",
+              "subjectName": "Školní akce",
               "teacherAbbrev": "",
               "teacherName": "",
-              "room": "208",
-              "groups": [
-                "4VO"
-              ],
+              "room": "",
+              "groups": [],
               "theme": "",
-              "change": null
+              "change": {
+                "type": "Absence",
+                "description": "Školní akce",
+                "time": "8:30 - 12:55",
+                "typeAbbrev": "SKA",
+                "typeName": "Školní akce"
+              }
             },
             {
               "hourId": 7,
-              "subjectAbbrev": "VO",
-              "subjectName": "Výtvarný obor",
+              "subjectAbbrev": "",
+              "subjectName": "",
               "teacherAbbrev": "",
               "teacherName": "",
-              "room": "208",
-              "groups": [
-                "4VO"
-              ],
+              "room": "",
+              "groups": [],
               "theme": "",
-              "change": null
+              "change": {
+                "type": "Removed",
+                "description": "Removed",
+                "time": "13:00 - 13:45",
+                "typeAbbrev": "",
+                "typeName": ""
+              }
             }
           ]
         }
