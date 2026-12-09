@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "timezone": "Europe/Prague",
   "className": "4.A",
-  "updatedAt": "2026-12-09T05:01:44.286Z",
+  "updatedAt": "2026-12-09T17:30:31.622Z",
   "weeks": {
     "last": {
       "label": "last",
@@ -979,7 +979,7 @@
               "teacherName": "",
               "room": "206",
               "groups": [],
-              "theme": "",
+              "theme": "Artikel, Konnektoren (um/anstatt/ohne zu)",
               "change": null
             },
             {
@@ -990,7 +990,7 @@
               "teacherName": "",
               "room": "109",
               "groups": [],
-              "theme": "",
+              "theme": "Konnektoren (um/anstatt/ohne zu)",
               "change": null
             },
             {
@@ -1001,7 +1001,7 @@
               "teacherName": "",
               "room": "102",
               "groups": [],
-              "theme": "",
+              "theme": "Vektoren im Raum: Regeln und Raumvorstellung; Üben für die SA",
               "change": null
             },
             {
@@ -1027,7 +1027,7 @@
               "groups": [
                 "4SJ1"
               ],
-              "theme": "",
+              "theme": "El tiempo atmosférico p. 15, 16",
               "change": null
             },
             {
@@ -1038,7 +1038,7 @@
               "teacherName": "",
               "room": "105",
               "groups": [],
-              "theme": "",
+              "theme": "Klima u Vegetationsyonen Samerika: Küstenwüsten",
               "change": null
             },
             {
@@ -1049,7 +1049,7 @@
               "teacherName": "",
               "room": "102",
               "groups": [],
-              "theme": "",
+              "theme": "Schall und Schallübertragung",
               "change": null
             },
             {
@@ -1060,7 +1060,7 @@
               "teacherName": "",
               "room": "110",
               "groups": [],
-              "theme": "",
+              "theme": "Popis, líčení",
               "change": null
             },
             {
@@ -1410,13 +1410,7 @@
                 "4SJ1"
               ],
               "theme": "",
-              "change": {
-                "type": "Substitution",
-                "description": "Substitution",
-                "time": "10:25 - 11:10",
-                "typeAbbrev": "",
-                "typeName": ""
-              }
+              "change": null
             },
             {
               "hourId": 5,
