@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "timezone": "Europe/Prague",
   "className": "4.A",
-  "updatedAt": "2026-12-10T05:01:41.372Z",
+  "updatedAt": "2026-12-10T19:02:43.217Z",
   "weeks": {
     "last": {
       "label": "last",
@@ -1090,7 +1090,7 @@
               "teacherName": "",
               "room": "206",
               "groups": [],
-              "theme": "",
+              "theme": "Habsburger - Spanische Linie, Österreichische Linie",
               "change": null
             },
             {
@@ -1101,7 +1101,7 @@
               "teacherName": "",
               "room": "109",
               "groups": [],
-              "theme": "",
+              "theme": "Konnektoren, Meinungsrede",
               "change": null
             },
             {
@@ -1112,7 +1112,7 @@
               "teacherName": "",
               "room": "109",
               "groups": [],
-              "theme": "",
+              "theme": "Konnektoren, Kommunikation",
               "change": null
             },
             {
@@ -1125,7 +1125,7 @@
               "groups": [
                 "4S1A"
               ],
-              "theme": "",
+              "theme": "Unidad 1 los verbos irregulares en presente p. 17",
               "change": null
             },
             {
@@ -1147,7 +1147,7 @@
               "teacherName": "",
               "room": "102",
               "groups": [],
-              "theme": "",
+              "theme": "Huygensches Prinzip",
               "change": null
             },
             {
@@ -1160,7 +1160,7 @@
               "groups": [
                 "NOD1"
               ],
-              "theme": "",
+              "theme": "Hörverstehen B2, S. 42-43",
               "change": null
             }
           ]
@@ -1410,7 +1410,13 @@
                 "4SJ1"
               ],
               "theme": "",
-              "change": null
+              "change": {
+                "type": "Substitution",
+                "description": "Substitution",
+                "time": "10:25 - 11:10",
+                "typeAbbrev": "",
+                "typeName": ""
+              }
             },
             {
               "hourId": 5,
