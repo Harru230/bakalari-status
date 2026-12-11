@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "timezone": "Europe/Prague",
   "className": "4.A",
-  "updatedAt": "2026-12-11T05:01:51.753Z",
+  "updatedAt": "2026-12-11T20:18:10.612Z",
   "weeks": {
     "last": {
       "label": "last",
@@ -1136,7 +1136,7 @@
               "teacherName": "",
               "room": "106",
               "groups": [],
-              "theme": "",
+              "theme": "Havlíček",
               "change": null
             },
             {
@@ -1181,7 +1181,7 @@
               "groups": [
                 "NPMO"
               ],
-              "theme": "",
+              "theme": "Ungleichungen",
               "change": null
             },
             {
@@ -1192,7 +1192,7 @@
               "teacherName": "",
               "room": "JID",
               "groups": [],
-              "theme": "",
+              "theme": "2SA",
               "change": {
                 "type": "RoomChanged",
                 "description": "RoomChanged",
@@ -1209,7 +1209,7 @@
               "teacherName": "",
               "room": "206",
               "groups": [],
-              "theme": "",
+              "theme": "2SA",
               "change": {
                 "type": "Added",
                 "description": "Added",
@@ -1228,7 +1228,7 @@
               "groups": [
                 "4TMa"
               ],
-              "theme": "",
+              "theme": "viz. kol. Přibylová",
               "change": null
             },
             {
@@ -1241,7 +1241,7 @@
               "groups": [
                 "4ITK"
               ],
-              "theme": "",
+              "theme": "Mathe-SA",
               "change": null
             },
             {
@@ -1252,7 +1252,7 @@
               "teacherName": "",
               "room": "210",
               "groups": [],
-              "theme": "",
+              "theme": "Záložka do knihy - laminace",
               "change": {
                 "type": "Substitution",
                 "description": "Substitution",
@@ -1271,7 +1271,7 @@
               "groups": [
                 "4VO"
               ],
-              "theme": "",
+              "theme": "Záložka do knihy - laminace",
               "change": null
             },
             {
@@ -1284,7 +1284,7 @@
               "groups": [
                 "4VO"
               ],
-              "theme": "",
+              "theme": "Záložka do knihy - laminace",
               "change": null
             }
           ]
