@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "timezone": "Europe/Prague",
   "className": "4.A",
-  "updatedAt": "2026-12-14T05:01:37.690Z",
+  "updatedAt": "2026-12-14T20:13:11.741Z",
   "weeks": {
     "last": {
       "label": "last",
@@ -341,7 +341,7 @@
               "groups": [
                 "4S1a"
               ],
-              "theme": "",
+              "theme": "El tiempo atmosférico",
               "change": null
             },
             {
@@ -706,7 +706,7 @@
               "teacherName": "",
               "room": "101",
               "groups": [],
-              "theme": "",
+              "theme": "Verbesserung SA",
               "change": {
                 "type": "Substitution",
                 "description": "Substitution",
@@ -723,7 +723,7 @@
               "teacherName": "",
               "room": "206",
               "groups": [],
-              "theme": "",
+              "theme": "Presentations, Schularbeitsrückgabe",
               "change": null
             },
             {
@@ -736,7 +736,7 @@
               "groups": [
                 "4SJ1"
               ],
-              "theme": "",
+              "theme": "Unidad 1 - Ejercicios en línea",
               "change": {
                 "type": "Substitution",
                 "description": "Substitution",
@@ -753,7 +753,7 @@
               "teacherName": "",
               "room": "205",
               "groups": [],
-              "theme": "",
+              "theme": "One Flew Over the Cockoo&apos;s Nest",
               "change": {
                 "type": "Substitution",
                 "description": "Substitution",
@@ -770,7 +770,7 @@
               "teacherName": "",
               "room": "204",
               "groups": [],
-              "theme": "",
+              "theme": "Prager Fenstersturz",
               "change": null
             },
             {
@@ -781,7 +781,7 @@
               "teacherName": "",
               "room": "201",
               "groups": [],
-              "theme": "",
+              "theme": "Opakování",
               "change": null
             },
             {
@@ -833,12 +833,18 @@
               "subjectName": "Tělesná výchova",
               "teacherAbbrev": "",
               "teacherName": "",
-              "room": "",
+              "room": "TURN",
               "groups": [
                 "4TKa"
               ],
               "theme": "",
-              "change": null
+              "change": {
+                "type": "Substitution",
+                "description": "Substitution",
+                "time": "9:25 - 10:10",
+                "typeAbbrev": "",
+                "typeName": ""
+              }
             },
             {
               "hourId": 4,
@@ -859,12 +865,18 @@
               "subjectName": "Tělesná výchova",
               "teacherAbbrev": "",
               "teacherName": "",
-              "room": "",
+              "room": "TURN",
               "groups": [
                 "4TKa"
               ],
               "theme": "",
-              "change": null
+              "change": {
+                "type": "Substitution",
+                "description": "Substitution",
+                "time": "10:25 - 11:10",
+                "typeAbbrev": "",
+                "typeName": ""
+              }
             },
             {
               "hourId": 5,
@@ -1049,14 +1061,20 @@
           "atoms": [
             {
               "hourId": 2,
-              "subjectAbbrev": "D",
-              "subjectName": "Dějepis",
+              "subjectAbbrev": "",
+              "subjectName": "",
               "teacherAbbrev": "",
               "teacherName": "",
-              "room": "206",
+              "room": "",
               "groups": [],
               "theme": "",
-              "change": null
+              "change": {
+                "type": "Canceled",
+                "description": "Canceled",
+                "time": "8:30 - 9:15",
+                "typeAbbrev": "",
+                "typeName": ""
+              }
             },
             {
               "hourId": 3,
