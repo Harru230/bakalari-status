@@ -2,683 +2,10 @@
   "schemaVersion": 1,
   "timezone": "Europe/Prague",
   "className": "4.A",
-  "updatedAt": "2026-12-13T18:39:28.786Z",
+  "updatedAt": "2026-12-14T05:01:37.690Z",
   "weeks": {
     "last": {
       "label": "last",
-      "className": "4.A",
-      "startDate": "2026-11-30",
-      "endDate": "2026-12-04",
-      "hours": [
-        {
-          "id": 1,
-          "caption": "0",
-          "beginTime": "7:45",
-          "endTime": "8:30"
-        },
-        {
-          "id": 2,
-          "caption": "1",
-          "beginTime": "8:30",
-          "endTime": "9:15"
-        },
-        {
-          "id": 3,
-          "caption": "2",
-          "beginTime": "9:25",
-          "endTime": "10:10"
-        },
-        {
-          "id": 4,
-          "caption": "3",
-          "beginTime": "10:25",
-          "endTime": "11:10"
-        },
-        {
-          "id": 5,
-          "caption": "4",
-          "beginTime": "11:20",
-          "endTime": "12:05"
-        },
-        {
-          "id": 6,
-          "caption": "5",
-          "beginTime": "12:10",
-          "endTime": "12:55"
-        },
-        {
-          "id": 7,
-          "caption": "6",
-          "beginTime": "13:00",
-          "endTime": "13:45"
-        },
-        {
-          "id": 8,
-          "caption": "7",
-          "beginTime": "13:50",
-          "endTime": "14:35"
-        },
-        {
-          "id": 9,
-          "caption": "8",
-          "beginTime": "14:40",
-          "endTime": "15:25"
-        },
-        {
-          "id": 10,
-          "caption": "9",
-          "beginTime": "15:30",
-          "endTime": "16:15"
-        },
-        {
-          "id": 11,
-          "caption": "10",
-          "beginTime": "16:20",
-          "endTime": "17:05"
-        }
-      ],
-      "days": [
-        {
-          "date": "2026-11-30",
-          "dayOfWeek": 1,
-          "dayType": "WorkDay",
-          "dayDescription": "",
-          "atoms": [
-            {
-              "hourId": 2,
-              "subjectAbbrev": "",
-              "subjectName": "",
-              "teacherAbbrev": "",
-              "teacherName": "",
-              "room": "",
-              "groups": [],
-              "theme": "",
-              "change": {
-                "type": "Canceled",
-                "description": "Canceled",
-                "time": "8:30 - 9:15",
-                "typeAbbrev": "",
-                "typeName": ""
-              }
-            },
-            {
-              "hourId": 3,
-              "subjectAbbrev": "M",
-              "subjectName": "Matematika",
-              "teacherAbbrev": "",
-              "teacherName": "",
-              "room": "206",
-              "groups": [],
-              "theme": "Selbstorganisiertes Lernen",
-              "change": {
-                "type": "Substitution",
-                "description": "Substitution",
-                "time": "9:25 - 10:10",
-                "typeAbbrev": "",
-                "typeName": ""
-              }
-            },
-            {
-              "hourId": 4,
-              "subjectAbbrev": "SJ",
-              "subjectName": "Španělský jazyk",
-              "teacherAbbrev": "",
-              "teacherName": "",
-              "room": "E14",
-              "groups": [
-                "4SJ1"
-              ],
-              "theme": "Unidad 10 los colores, los muebles p. 95",
-              "change": null
-            },
-            {
-              "hourId": 5,
-              "subjectAbbrev": "CH",
-              "subjectName": "Chemie",
-              "teacherAbbrev": "",
-              "teacherName": "",
-              "room": "205",
-              "groups": [],
-              "theme": "Test",
-              "change": null
-            },
-            {
-              "hourId": 6,
-              "subjectAbbrev": "D",
-              "subjectName": "Dějepis",
-              "teacherAbbrev": "",
-              "teacherName": "",
-              "room": "204",
-              "groups": [],
-              "theme": "Reformation, Gegenreformation",
-              "change": null
-            },
-            {
-              "hourId": 8,
-              "subjectAbbrev": "CJL",
-              "subjectName": "Český jazyk a literatura",
-              "teacherAbbrev": "",
-              "teacherName": "",
-              "room": "201",
-              "groups": [],
-              "theme": "Erben",
-              "change": null
-            },
-            {
-              "hourId": 9,
-              "subjectAbbrev": "OSZ",
-              "subjectName": "Občanský a společenskovědní základ",
-              "teacherAbbrev": "",
-              "teacherName": "",
-              "room": "112",
-              "groups": [],
-              "theme": "",
-              "change": null
-            }
-          ]
-        },
-        {
-          "date": "2026-12-01",
-          "dayOfWeek": 2,
-          "dayType": "WorkDay",
-          "dayDescription": "",
-          "atoms": [
-            {
-              "hourId": 2,
-              "subjectAbbrev": "",
-              "subjectName": "",
-              "teacherAbbrev": "",
-              "teacherName": "",
-              "room": "",
-              "groups": [],
-              "theme": "",
-              "change": {
-                "type": "Removed",
-                "description": "Removed",
-                "time": "8:30 - 9:15",
-                "typeAbbrev": "",
-                "typeName": ""
-              }
-            },
-            {
-              "hourId": 3,
-              "subjectAbbrev": "Tv",
-              "subjectName": "Tělesná výchova",
-              "teacherAbbrev": "",
-              "teacherName": "",
-              "room": "TURN",
-              "groups": [
-                "4TVK"
-              ],
-              "theme": "Pětiboj",
-              "change": null
-            },
-            {
-              "hourId": 3,
-              "subjectAbbrev": "Tv",
-              "subjectName": "Tělesná výchova",
-              "teacherAbbrev": "",
-              "teacherName": "",
-              "room": "",
-              "groups": [
-                "4TKa"
-              ],
-              "theme": "viz zápis David Lukeš",
-              "change": null
-            },
-            {
-              "hourId": 4,
-              "subjectAbbrev": "Tv",
-              "subjectName": "Tělesná výchova",
-              "teacherAbbrev": "",
-              "teacherName": "",
-              "room": "TURN",
-              "groups": [
-                "4TVK"
-              ],
-              "theme": "Pětiboj",
-              "change": null
-            },
-            {
-              "hourId": 4,
-              "subjectAbbrev": "Tv",
-              "subjectName": "Tělesná výchova",
-              "teacherAbbrev": "",
-              "teacherName": "",
-              "room": "",
-              "groups": [
-                "4TKa"
-              ],
-              "theme": "viz zápis David Lukeš",
-              "change": null
-            },
-            {
-              "hourId": 5,
-              "subjectAbbrev": "NJ",
-              "subjectName": "Německý jazyk",
-              "teacherAbbrev": "",
-              "teacherName": "",
-              "room": "206",
-              "groups": [],
-              "theme": "Satzbau (Relativsätze, Nachtrag, etc)",
-              "change": {
-                "type": "Added",
-                "description": "Added",
-                "time": "11:20 - 12:05",
-                "typeAbbrev": "",
-                "typeName": ""
-              }
-            },
-            {
-              "hourId": 6,
-              "subjectAbbrev": "AJ",
-              "subjectName": "Anglický jazyk",
-              "teacherAbbrev": "",
-              "teacherName": "",
-              "room": "101",
-              "groups": [],
-              "theme": "Working on the presentations",
-              "change": {
-                "type": "Substitution",
-                "description": "Substitution",
-                "time": "12:10 - 12:55",
-                "typeAbbrev": "",
-                "typeName": ""
-              }
-            },
-            {
-              "hourId": 7,
-              "subjectAbbrev": "AJ",
-              "subjectName": "Anglický jazyk",
-              "teacherAbbrev": "",
-              "teacherName": "",
-              "room": "209",
-              "groups": [],
-              "theme": "Schularbeitsstoff, Presentation",
-              "change": null
-            },
-            {
-              "hourId": 9,
-              "subjectAbbrev": "SPSV",
-              "subjectName": "Svět práce a společenské vědy",
-              "teacherAbbrev": "",
-              "teacherName": "",
-              "room": "106",
-              "groups": [],
-              "theme": "Erkunden von Interessensgebieten",
-              "change": null
-            }
-          ]
-        },
-        {
-          "date": "2026-12-02",
-          "dayOfWeek": 3,
-          "dayType": "WorkDay",
-          "dayDescription": "",
-          "atoms": [
-            {
-              "hourId": 2,
-              "subjectAbbrev": "NJ",
-              "subjectName": "Německý jazyk",
-              "teacherAbbrev": "",
-              "teacherName": "",
-              "room": "206",
-              "groups": [],
-              "theme": "Zusammen leben",
-              "change": null
-            },
-            {
-              "hourId": 3,
-              "subjectAbbrev": "NJ",
-              "subjectName": "Německý jazyk",
-              "teacherAbbrev": "",
-              "teacherName": "",
-              "room": "109",
-              "groups": [],
-              "theme": "Zusammen leben",
-              "change": null
-            },
-            {
-              "hourId": 4,
-              "subjectAbbrev": "M",
-              "subjectName": "Matematika",
-              "teacherAbbrev": "",
-              "teacherName": "",
-              "room": "102",
-              "groups": [],
-              "theme": "Samostatné studium",
-              "change": {
-                "type": "Substitution",
-                "description": "Substitution",
-                "time": "10:25 - 11:10",
-                "typeAbbrev": "",
-                "typeName": ""
-              }
-            },
-            {
-              "hourId": 5,
-              "subjectAbbrev": "SJ",
-              "subjectName": "Španělský jazyk",
-              "teacherAbbrev": "",
-              "teacherName": "",
-              "room": "",
-              "groups": [
-                "4S1a"
-              ],
-              "theme": "La casa / piso de ensueńo. Manual p.96",
-              "change": null
-            },
-            {
-              "hourId": 5,
-              "subjectAbbrev": "SJ",
-              "subjectName": "Španělský jazyk",
-              "teacherAbbrev": "",
-              "teacherName": "",
-              "room": "209",
-              "groups": [
-                "4SJ1"
-              ],
-              "theme": "La casa / piso de ensueno Manual p. 96",
-              "change": null
-            },
-            {
-              "hourId": 7,
-              "subjectAbbrev": "",
-              "subjectName": "",
-              "teacherAbbrev": "",
-              "teacherName": "",
-              "room": "",
-              "groups": [],
-              "theme": "",
-              "change": {
-                "type": "Removed",
-                "description": "Removed",
-                "time": "13:00 - 13:45",
-                "typeAbbrev": "",
-                "typeName": ""
-              }
-            },
-            {
-              "hourId": 8,
-              "subjectAbbrev": "",
-              "subjectName": "",
-              "teacherAbbrev": "",
-              "teacherName": "",
-              "room": "",
-              "groups": [],
-              "theme": "",
-              "change": {
-                "type": "Removed",
-                "description": "Removed",
-                "time": "13:50 - 14:35",
-                "typeAbbrev": "",
-                "typeName": ""
-              }
-            },
-            {
-              "hourId": 9,
-              "subjectAbbrev": "",
-              "subjectName": "",
-              "teacherAbbrev": "",
-              "teacherName": "",
-              "room": "",
-              "groups": [],
-              "theme": "",
-              "change": {
-                "type": "Removed",
-                "description": "Removed",
-                "time": "14:40 - 15:25",
-                "typeAbbrev": "",
-                "typeName": ""
-              }
-            },
-            {
-              "hourId": 10,
-              "subjectAbbrev": "",
-              "subjectName": "",
-              "teacherAbbrev": "",
-              "teacherName": "",
-              "room": "",
-              "groups": [],
-              "theme": "",
-              "change": {
-                "type": "Removed",
-                "description": "Removed",
-                "time": "15:30 - 16:15",
-                "typeAbbrev": "",
-                "typeName": ""
-              }
-            }
-          ]
-        },
-        {
-          "date": "2026-12-03",
-          "dayOfWeek": 4,
-          "dayType": "WorkDay",
-          "dayDescription": "",
-          "atoms": [
-            {
-              "hourId": 2,
-              "subjectAbbrev": "CJL",
-              "subjectName": "Český jazyk a literatura",
-              "teacherAbbrev": "",
-              "teacherName": "",
-              "room": "105",
-              "groups": [],
-              "theme": "2. SA",
-              "change": {
-                "type": "Added",
-                "description": "Added",
-                "time": "8:30 - 9:15",
-                "typeAbbrev": "",
-                "typeName": ""
-              }
-            },
-            {
-              "hourId": 3,
-              "subjectAbbrev": "CJL",
-              "subjectName": "Český jazyk a literatura",
-              "teacherAbbrev": "",
-              "teacherName": "",
-              "room": "105",
-              "groups": [],
-              "theme": "Tschechisch-Schularbeit",
-              "change": {
-                "type": "Substitution",
-                "description": "Substitution",
-                "time": "9:25 - 10:10",
-                "typeAbbrev": "",
-                "typeName": ""
-              }
-            },
-            {
-              "hourId": 4,
-              "subjectAbbrev": "NJ",
-              "subjectName": "Německý jazyk",
-              "teacherAbbrev": "",
-              "teacherName": "",
-              "room": "109",
-              "groups": [],
-              "theme": "Artikel",
-              "change": null
-            },
-            {
-              "hourId": 5,
-              "subjectAbbrev": "SJ",
-              "subjectName": "Španělský jazyk",
-              "teacherAbbrev": "",
-              "teacherName": "",
-              "room": "110",
-              "groups": [
-                "4S1A"
-              ],
-              "theme": "Mi casa de ensueno, Alegría 2 unidad 1 ?Qué hacemos? p. 14, 15",
-              "change": null
-            },
-            {
-              "hourId": 7,
-              "subjectAbbrev": "CJL",
-              "subjectName": "Český jazyk a literatura",
-              "teacherAbbrev": "",
-              "teacherName": "",
-              "room": "106",
-              "groups": [],
-              "theme": "Němcová",
-              "change": null
-            },
-            {
-              "hourId": 8,
-              "subjectAbbrev": "F",
-              "subjectName": "Fyzika",
-              "teacherAbbrev": "",
-              "teacherName": "",
-              "room": "102",
-              "groups": [],
-              "theme": "Stehende Welle in Musikinstrumenten",
-              "change": null
-            },
-            {
-              "hourId": 9,
-              "subjectAbbrev": "NOD",
-              "subjectName": "NPÖSD",
-              "teacherAbbrev": "",
-              "teacherName": "",
-              "room": "112",
-              "groups": [
-                "NOD1"
-              ],
-              "theme": "Leseverstehen B2, Aufgaben 3+4, S. 40-41",
-              "change": null
-            }
-          ]
-        },
-        {
-          "date": "2026-12-04",
-          "dayOfWeek": 5,
-          "dayType": "WorkDay",
-          "dayDescription": "",
-          "atoms": [
-            {
-              "hourId": 1,
-              "subjectAbbrev": "NPMO",
-              "subjectName": "Mathematika - olympiáda",
-              "teacherAbbrev": "",
-              "teacherName": "",
-              "room": "102",
-              "groups": [
-                "NPMO"
-              ],
-              "theme": "Vietasche Formeln, Ungleichungen (2.3.4, 2.3.8, 2.4.14)",
-              "change": null
-            },
-            {
-              "hourId": 2,
-              "subjectAbbrev": "SKA",
-              "subjectName": "Školní akce",
-              "teacherAbbrev": "",
-              "teacherName": "",
-              "room": "",
-              "groups": [],
-              "theme": "",
-              "change": {
-                "type": "Absence",
-                "description": "Školní akce",
-                "time": "8:30 - 12:55",
-                "typeAbbrev": "SKA",
-                "typeName": "Školní akce"
-              }
-            },
-            {
-              "hourId": 3,
-              "subjectAbbrev": "SKA",
-              "subjectName": "Školní akce",
-              "teacherAbbrev": "",
-              "teacherName": "",
-              "room": "",
-              "groups": [],
-              "theme": "",
-              "change": {
-                "type": "Absence",
-                "description": "Školní akce",
-                "time": "8:30 - 12:55",
-                "typeAbbrev": "SKA",
-                "typeName": "Školní akce"
-              }
-            },
-            {
-              "hourId": 4,
-              "subjectAbbrev": "SKA",
-              "subjectName": "Školní akce",
-              "teacherAbbrev": "",
-              "teacherName": "",
-              "room": "",
-              "groups": [],
-              "theme": "",
-              "change": {
-                "type": "Absence",
-                "description": "Školní akce",
-                "time": "8:30 - 12:55",
-                "typeAbbrev": "SKA",
-                "typeName": "Školní akce"
-              }
-            },
-            {
-              "hourId": 5,
-              "subjectAbbrev": "SKA",
-              "subjectName": "Školní akce",
-              "teacherAbbrev": "",
-              "teacherName": "",
-              "room": "",
-              "groups": [],
-              "theme": "",
-              "change": {
-                "type": "Absence",
-                "description": "Školní akce",
-                "time": "8:30 - 12:55",
-                "typeAbbrev": "SKA",
-                "typeName": "Školní akce"
-              }
-            },
-            {
-              "hourId": 6,
-              "subjectAbbrev": "SKA",
-              "subjectName": "Školní akce",
-              "teacherAbbrev": "",
-              "teacherName": "",
-              "room": "",
-              "groups": [],
-              "theme": "",
-              "change": {
-                "type": "Absence",
-                "description": "Školní akce",
-                "time": "8:30 - 12:55",
-                "typeAbbrev": "SKA",
-                "typeName": "Školní akce"
-              }
-            },
-            {
-              "hourId": 7,
-              "subjectAbbrev": "",
-              "subjectName": "",
-              "teacherAbbrev": "",
-              "teacherName": "",
-              "room": "",
-              "groups": [],
-              "theme": "",
-              "change": {
-                "type": "Removed",
-                "description": "Removed",
-                "time": "13:00 - 13:45",
-                "typeAbbrev": "",
-                "typeName": ""
-              }
-            }
-          ]
-        }
-      ]
-    },
-    "current": {
-      "label": "current",
       "className": "4.A",
       "startDate": "2026-12-07",
       "endDate": "2026-12-11",
@@ -1291,8 +618,8 @@
         }
       ]
     },
-    "next": {
-      "label": "next",
+    "current": {
+      "label": "current",
       "className": "4.A",
       "startDate": "2026-12-14",
       "endDate": "2026-12-18",
@@ -1929,6 +1256,117 @@
               }
             }
           ]
+        }
+      ]
+    },
+    "next": {
+      "label": "next",
+      "className": "",
+      "startDate": "2026-12-21",
+      "endDate": "2026-12-25",
+      "hours": [
+        {
+          "id": 1,
+          "caption": "0",
+          "beginTime": "7:45",
+          "endTime": "8:30"
+        },
+        {
+          "id": 2,
+          "caption": "1",
+          "beginTime": "8:30",
+          "endTime": "9:15"
+        },
+        {
+          "id": 3,
+          "caption": "2",
+          "beginTime": "9:25",
+          "endTime": "10:10"
+        },
+        {
+          "id": 4,
+          "caption": "3",
+          "beginTime": "10:25",
+          "endTime": "11:10"
+        },
+        {
+          "id": 5,
+          "caption": "4",
+          "beginTime": "11:20",
+          "endTime": "12:05"
+        },
+        {
+          "id": 6,
+          "caption": "5",
+          "beginTime": "12:10",
+          "endTime": "12:55"
+        },
+        {
+          "id": 7,
+          "caption": "6",
+          "beginTime": "13:00",
+          "endTime": "13:45"
+        },
+        {
+          "id": 8,
+          "caption": "7",
+          "beginTime": "13:50",
+          "endTime": "14:35"
+        },
+        {
+          "id": 9,
+          "caption": "8",
+          "beginTime": "14:40",
+          "endTime": "15:25"
+        },
+        {
+          "id": 10,
+          "caption": "9",
+          "beginTime": "15:30",
+          "endTime": "16:15"
+        },
+        {
+          "id": 11,
+          "caption": "10",
+          "beginTime": "16:20",
+          "endTime": "17:05"
+        }
+      ],
+      "days": [
+        {
+          "date": "2026-12-21",
+          "dayOfWeek": 1,
+          "dayType": "Holiday",
+          "dayDescription": "",
+          "atoms": []
+        },
+        {
+          "date": "2026-12-22",
+          "dayOfWeek": 2,
+          "dayType": "Holiday",
+          "dayDescription": "",
+          "atoms": []
+        },
+        {
+          "date": "2026-12-23",
+          "dayOfWeek": 3,
+          "dayType": "Holiday",
+          "dayDescription": "",
+          "atoms": []
+        },
+        {
+          "date": "2026-12-24",
+          "dayOfWeek": 4,
+          "dayType": "Celebration",
+          "dayDescription": "Štědrý den",
+          "atoms": []
+        },
+        {
+          "date": "2026-12-25",
+          "dayOfWeek": 5,
+          "dayType": "Celebration",
+          "dayDescription": "1. svátek vánoční",
+          "atoms": []
         }
       ]
     },
