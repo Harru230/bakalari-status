@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "timezone": "Europe/Prague",
   "className": "4.A",
-  "updatedAt": "2026-12-15T05:01:11.254Z",
+  "updatedAt": "2026-12-15T23:56:49.762Z",
   "weeks": {
     "last": {
       "label": "last",
@@ -172,7 +172,7 @@
               "teacherName": "",
               "room": "112",
               "groups": [],
-              "theme": "",
+              "theme": "Patristika",
               "change": null
             }
           ]
@@ -792,7 +792,7 @@
               "teacherName": "",
               "room": "112",
               "groups": [],
-              "theme": "",
+              "theme": "Patristika",
               "change": null
             }
           ]
@@ -811,7 +811,7 @@
               "teacherName": "",
               "room": "109",
               "groups": [],
-              "theme": "",
+              "theme": "Nomen-Verb-Verbindung",
               "change": null
             },
             {
@@ -824,7 +824,7 @@
               "groups": [
                 "4TVK"
               ],
-              "theme": "",
+              "theme": "Vánoční turnaj",
               "change": null
             },
             {
@@ -837,7 +837,7 @@
               "groups": [
                 "4TKa"
               ],
-              "theme": "",
+              "theme": "Vánoční turnaj",
               "change": {
                 "type": "Substitution",
                 "description": "Substitution",
@@ -856,7 +856,7 @@
               "groups": [
                 "4TVK"
               ],
-              "theme": "",
+              "theme": "Vánoční turnaj",
               "change": null
             },
             {
@@ -869,7 +869,7 @@
               "groups": [
                 "4TKa"
               ],
-              "theme": "",
+              "theme": "Vánoční turnaj",
               "change": {
                 "type": "Substitution",
                 "description": "Substitution",
@@ -886,7 +886,7 @@
               "teacherName": "",
               "room": "101",
               "groups": [],
-              "theme": "",
+              "theme": "Vektorprodukt",
               "change": null
             },
             {
@@ -897,7 +897,7 @@
               "teacherName": "",
               "room": "101",
               "groups": [],
-              "theme": "",
+              "theme": "Überblick und Wiederholung Latein/Südamerika: Wirtschaftspolitik und physische Geographie",
               "change": null
             },
             {
@@ -908,7 +908,7 @@
               "teacherName": "",
               "room": "209",
               "groups": [],
-              "theme": "",
+              "theme": "One Flew Over the Cockoo&apos;s Nest",
               "change": null
             },
             {
@@ -919,7 +919,7 @@
               "teacherName": "",
               "room": "106",
               "groups": [],
-              "theme": "",
+              "theme": "Erkunden von Interessensgebieten",
               "change": null
             }
           ]
