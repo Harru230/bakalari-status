@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "timezone": "Europe/Prague",
   "className": "4.A",
-  "updatedAt": "2026-12-16T05:01:49.083Z",
+  "updatedAt": "2026-12-16T14:58:24.867Z",
   "weeks": {
     "last": {
       "label": "last",
@@ -938,7 +938,7 @@
               "teacherName": "",
               "room": "109",
               "groups": [],
-              "theme": "",
+              "theme": "Schularbeit",
               "change": {
                 "type": "RoomChanged",
                 "description": "RoomChanged",
@@ -955,7 +955,7 @@
               "teacherName": "",
               "room": "109",
               "groups": [],
-              "theme": "",
+              "theme": "Schularbeit",
               "change": null
             },
             {
@@ -966,7 +966,7 @@
               "teacherName": "",
               "room": "102",
               "groups": [],
-              "theme": "",
+              "theme": "Vektorprodukt",
               "change": null
             },
             {
@@ -992,7 +992,7 @@
               "groups": [
                 "4SJ1"
               ],
-              "theme": "",
+              "theme": "Película: Coco, los pronombres del objeto directo p. 17, 18, &quot;ir&quot;, &quot;venir&quot;",
               "change": null
             },
             {
@@ -1003,7 +1003,7 @@
               "teacherName": "",
               "room": "105",
               "groups": [],
-              "theme": "",
+              "theme": "Überblick und Wiederholung Latein/Südamerika: Wirtschaftspolitik und physische Geographie",
               "change": null
             },
             {
@@ -1014,7 +1014,7 @@
               "teacherName": "",
               "room": "102",
               "groups": [],
-              "theme": "",
+              "theme": "Prinzip von Huygens",
               "change": null
             },
             {
