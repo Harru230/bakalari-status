@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "timezone": "Europe/Prague",
   "className": "4.A",
-  "updatedAt": "2026-12-17T05:01:38.732Z",
+  "updatedAt": "2026-12-17T10:41:52.050Z",
   "weeks": {
     "last": {
       "label": "last",
@@ -1084,7 +1084,7 @@
               "teacherName": "",
               "room": "109",
               "groups": [],
-              "theme": "",
+              "theme": "Literatur",
               "change": null
             },
             {
@@ -1108,7 +1108,7 @@
               "groups": [
                 "4S1A"
               ],
-              "theme": "",
+              "theme": "Película: Coco",
               "change": null
             },
             {
