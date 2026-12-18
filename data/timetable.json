@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "timezone": "Europe/Prague",
   "className": "4.A",
-  "updatedAt": "2026-12-17T10:41:52.050Z",
+  "updatedAt": "2026-12-18T05:01:59.081Z",
   "weeks": {
     "last": {
       "label": "last",
@@ -1095,7 +1095,7 @@
               "teacherName": "",
               "room": "109",
               "groups": [],
-              "theme": "",
+              "theme": "Literatur",
               "change": null
             },
             {
@@ -1119,7 +1119,7 @@
               "teacherName": "",
               "room": "106",
               "groups": [],
-              "theme": "",
+              "theme": "Vánoční hodina",
               "change": null
             },
             {
@@ -1130,7 +1130,7 @@
               "teacherName": "",
               "room": "102",
               "groups": [],
-              "theme": "",
+              "theme": "Weihnachtsstunde",
               "change": null
             },
             {
@@ -1143,7 +1143,7 @@
               "groups": [
                 "NOD1"
               ],
-              "theme": "",
+              "theme": "Weihnachtsstunde",
               "change": null
             }
           ]
